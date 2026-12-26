@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "identifier": "qphungios.com",
+  "name": "𝐇𝟒𝐜𝐤 • 𝐅𝐫𝐞𝐞 𝐅𝐢𝐫𝐞 𝐕𝐍",
+  "description": "make by @qphungios",
+  "accentColor": "#008080",
+  "icon": "assets/icon.png",
+  "packages": [
+    {
+      "identifier": "bypass",
+      "name": " mua hack ob56 ib admin 👇🏻",
+      "author": "qphungios",
+      "version": "1.0.0",
+      "summary": "𝐚𝐝𝐦𝐢𝐧 • 𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬",
+      "description": " 𝐙𝐚𝐥𝐨 𝟎𝟑𝟒𝟖𝟔𝟎𝟗𝟓𝟔𝟐 • 𝐓𝐞𝐥𝐞𝐆𝐫𝐚𝐦 @𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬 ",
+      "category": "𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+      "tags": [
+        "𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+        "𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )"
+      ],
+      "publishedAt": "2026-09-15T07:15:00Z",
+      "download": "packages/.3105",
+      "sha256": "f941e8fd16820579999309f11fccc4b551504e107a5f0f25258b76560af8c2d2",
+      "size": 373720,
+      "supportedOS": [
+    {
+      "minimum": "15.0",
+      "maximum": "36.7"
+    }
+      ],
+      "featured": true,
+      "isPrivate": false,
+      "icon": "assets/icon.png",
+      "screenshots": [
+        "assets/IMG_0361.png",
+        "assets/IMG_0804.png",
+        "assets/IMG_3456.png",
+        "assets/IMG_1208.png"
+      ],
+      "password": "@qphungios"
+    }
+  ]
+}

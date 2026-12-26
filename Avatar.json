@@ -1,0 +1,638 @@
+{
+  "schemaVersion": 1,
+  "identifier": "killua.com",
+  "name": "𝐇𝟒𝐜𝐤 • 𝐅𝐫𝐞𝐞 𝐅𝐢𝐫𝐞 𝐕𝐍",
+  "description": "make by @",
+  "accentColor": "#008080",
+  "icon": "assets/icon.png",
+  "packages": [
+    {
+      "identifier": "bunganten",
+      "name": "Aim Bụng-Anten",
+      "author": "killua",
+      "version": "1.0.0",
+      "summary": "𝐚𝐝𝐦𝐢𝐧 • 𝐊𝐢𝐥𝐥𝐮𝐚",
+      "description": "𝐙𝐚𝐥𝐨 𝟎𝟑𝟒𝟖𝟔𝟎𝟗𝟓𝟔𝟐 • 𝐓𝐞𝐥𝐞𝐆𝐫𝐚𝐦 @𝐊𝐢𝐥𝐥𝐮𝐚",
+      "category": "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+      "tags": [
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐧𝐭𝐞𝐧 𝐭𝐚𝐲 )",
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )"
+      ],
+      "publishedAt": "2026-09-15T08:00:00Z",
+      "download": "packages/Aim Bụng-Anten.3105",
+      "sha256": "4391261ebff78b5ac4633aae286a005887bb15d7e3e31b83cf25506c40e2f7a3",
+      "size": 48064,
+      "supportedOS": [
+        {
+          "minimum": "15.0",
+          "maximum": "36.7"
+        }
+      ],
+      "featured": false,
+      "isPrivate": false,
+      "icon": "assets/icon.png",
+      "screenshots": [
+        "assets/IMG_0361.png",
+        "assets/IMG_0804.png",
+        "assets/IMG_3456.png",
+        "assets/IMG_1208.png"
+      ],
+      "password": "killuatweaks"
+    },
+    {
+      "identifier": "bnhaimbot2",
+      "name": "Aim Bụng",
+      "author": "killua",
+      "version": "1.0.0",
+      "summary": "𝐚𝐝𝐦𝐢𝐧 • 𝐊𝐢𝐥𝐥𝐮𝐚",
+      "description": "𝐙𝐚𝐥𝐨 𝟎𝟑𝟒𝟖𝟔𝟎𝟗𝟓𝟔𝟐 • 𝐓𝐞𝐥𝐞𝐆𝐫𝐚𝐦 @𝐊𝐢𝐥𝐥𝐮𝐚",
+      "category": "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+      "tags": [
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )"
+      ],
+      "publishedAt": "2026-09-15T08:00:00Z",
+      "download": "packages/Aim Bụng.3105",
+      "sha256": "aa2fc22eba8f4ee2f4bcad712d48d021b2f4e5d34bb50e09b0e1de5906bb69ef",
+      "size": 48046,
+      "supportedOS": [
+        {
+          "minimum": "15.0",
+          "maximum": "36.7"
+        }
+      ],
+      "featured": false,
+      "isPrivate": false,
+      "icon": "assets/icon.png",
+      "screenshots": [
+        "assets/IMG_0361.png",
+        "assets/IMG_0804.png",
+        "assets/IMG_3456.png",
+        "assets/IMG_1208.png"
+      ],
+      "password": "killuatweaks"
+    },
+    {
+      "identifier": "bnhsj",
+      "name": "Aim Drag Cân Cap USP",
+      "author": "killua",
+      "version": "1.0.0",
+      "summary": "𝐚𝐝𝐦𝐢𝐧 • 𝐊𝐢𝐥𝐥𝐮𝐚",
+      "description": "𝐙𝐚𝐥𝐨 𝟎𝟑𝟒𝟖𝟔𝟎𝟗𝟓𝟔𝟐 • 𝐓𝐞𝐥𝐞𝐆𝐫𝐚𝐦 @𝐊𝐢𝐥𝐥𝐮𝐚",
+      "category": "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+      "tags": [
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )"
+      ],
+      "publishedAt": "2026-09-15T08:00:00Z",
+      "download": "packages/Aim Drag Cân Cap USP.3105",
+      "sha256": "a4bc70657b7129ae4f47850846e4b1c04b789170a415d35188d57994322c3346",
+      "size": 48512,
+      "supportedOS": [
+        {
+          "minimum": "15.0",
+          "maximum": "36.7"
+        }
+      ],
+      "featured": false,
+      "isPrivate": false,
+      "icon": "assets/icon.png",
+      "screenshots": [
+        "assets/IMG_0361.png",
+        "assets/IMG_0804.png",
+        "assets/IMG_3456.png",
+        "assets/IMG_1208.png"
+      ],
+      "password": "killuatweaks"
+    },
+    {
+      "identifier": "aimbotanten",
+      "name": "AimBot - Anten",
+      "author": "killua",
+      "version": "1.0.0",
+      "summary": "𝐚𝐝𝐦𝐢𝐧 • 𝐊𝐢𝐥𝐥𝐮𝐚",
+      "description": "𝐙𝐚𝐥𝐨 𝟎𝟑𝟒𝟖𝟔𝟎𝟗𝟓𝟔𝟐 • 𝐓𝐞𝐥𝐞𝐆𝐫𝐚𝐦 @𝐊𝐢𝐥𝐥𝐮𝐚",
+      "category": "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+      "tags": [
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐧𝐭𝐞𝐧 𝐭𝐚𝐲 )",
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )"
+      ],
+      "publishedAt": "2026-09-15T08:00:00Z",
+      "download": "packages/AimBot - Anten.3105",
+      "sha256": "e990911ac2bcf70bd8575cfeda22966478df4135adcda9599525ed9d996f8d48",
+      "size": 47948,
+      "supportedOS": [
+        {
+          "minimum": "15.0",
+          "maximum": "36.7"
+        }
+      ],
+      "featured": false,
+      "isPrivate": false,
+      "icon": "assets/icon.png",
+      "screenshots": [
+        "assets/IMG_0361.png",
+        "assets/IMG_0804.png",
+        "assets/IMG_3456.png",
+        "assets/IMG_1208.png"
+      ],
+      "password": "killuatweaks"
+    },
+    {
+      "identifier": "aimbaj",
+      "name": "AimChest - Ngực",
+      "author": "killua",
+      "version": "1.0.0",
+      "summary": "𝐚𝐝𝐦𝐢𝐧 • 𝐊𝐢𝐥𝐥𝐮𝐚",
+      "description": "𝐙𝐚𝐥𝐨 𝟎𝟑𝟒𝟖𝟔𝟎𝟗𝟓𝟔𝟐 • 𝐓𝐞𝐥𝐞𝐆𝐫𝐚𝐦 @𝐊𝐢𝐥𝐥𝐮𝐚",
+      "category": "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+      "tags": [
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )"
+      ],
+      "publishedAt": "2026-09-15T08:00:00Z",
+      "download": "packages/AimChest - Ngực.3105",
+      "sha256": "a5378a5b5afa81dadbdf9413c43a2fc35507de754045eb9ab20e3ee5b51a1623",
+      "size": 42547,
+      "supportedOS": [
+        {
+          "minimum": "15.0",
+          "maximum": "36.7"
+        }
+      ],
+      "featured": false,
+      "isPrivate": false,
+      "icon": "assets/icon.png",
+      "screenshots": [
+        "assets/IMG_0361.png",
+        "assets/IMG_0804.png",
+        "assets/IMG_3456.png",
+        "assets/IMG_1208.png"
+      ],
+      "password": "killuatweaks"
+    },
+    {
+      "identifier": "draganten",
+      "name": "AimDrag - Anten",
+      "author": "killua",
+      "version": "1.0.0",
+      "summary": "𝐚𝐝𝐦𝐢𝐧 • 𝐊𝐢𝐥𝐥𝐮𝐚",
+      "description": "𝐙𝐚𝐥𝐨 𝟎𝟑𝟒𝟖𝟔𝟎𝟗𝟓𝟔𝟐 • 𝐓𝐞𝐥𝐞𝐆𝐫𝐚𝐦 @𝐊𝐢𝐥𝐥𝐮𝐚",
+      "category": "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+      "tags": [
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐧𝐭𝐞𝐧 𝐭𝐚𝐲 )",
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )"
+      ],
+      "publishedAt": "2026-09-15T08:00:00Z",
+      "download": "packages/AimDrag - Anten.3105",
+      "sha256": "7aa3f719bac2103483d966d5dccf34513861131a3e75190e24f563155d0c8b38",
+      "size": 48047,
+      "supportedOS": [
+        {
+          "minimum": "15.0",
+          "maximum": "36.7"
+        }
+      ],
+      "featured": false,
+      "isPrivate": false,
+      "icon": "assets/icon.png",
+      "screenshots": [
+        "assets/IMG_0361.png",
+        "assets/IMG_0804.png",
+        "assets/IMG_3456.png",
+        "assets/IMG_1208.png"
+      ],
+      "password": "killuatweaks"
+    },
+    {
+      "identifier": "botaim",
+      "name": "AimDrag FF VN",
+      "author": "killua",
+      "version": "1.0.0",
+      "summary": "𝐚𝐝𝐦𝐢𝐧 • 𝐊𝐢𝐥𝐥𝐮𝐚",
+      "description": "𝐙𝐚𝐥𝐨 𝟎𝟑𝟒𝟖𝟔𝟎𝟗𝟓𝟔𝟐 • 𝐓𝐞𝐥𝐞𝐆𝐫𝐚𝐦 @𝐊𝐢𝐥𝐥𝐮𝐚",
+      "category": "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+      "tags": [
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )"
+      ],
+      "publishedAt": "2026-09-15T08:00:00Z",
+      "download": "packages/AimDrag FF VN.3105",
+      "sha256": "9c6de4130c3ca1d025636998770abddfbc3e3885fa2d76e986436bf5a79ae2a9",
+      "size": 48571,
+      "supportedOS": [
+        {
+          "minimum": "15.0",
+          "maximum": "36.7"
+        }
+      ],
+      "featured": false,
+      "isPrivate": false,
+      "icon": "assets/icon.png",
+      "screenshots": [
+        "assets/IMG_0361.png",
+        "assets/IMG_0804.png",
+        "assets/IMG_3456.png",
+        "assets/IMG_1208.png"
+      ],
+      "password": "killuatweaks"
+    },
+    {
+      "identifier": "aimbamm",
+      "name": "AimDrag Vùng Rộng",
+      "author": "killua",
+      "version": "1.0.0",
+      "summary": "𝐚𝐝𝐦𝐢𝐧 • 𝐊𝐢𝐥𝐥𝐮𝐚",
+      "description": "𝐙𝐚𝐥𝐨 𝟎𝟑𝟒𝟖𝟔𝟎𝟗𝟓𝟔𝟐 • 𝐓𝐞𝐥𝐞𝐆𝐫𝐚𝐦 @𝐊𝐢𝐥𝐥𝐮𝐚",
+      "category": "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+      "tags": [
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )"
+      ],
+      "publishedAt": "2026-09-15T08:00:00Z",
+      "download": "packages/AimDrag Vùng Rộng.3105",
+      "sha256": "aeb5bf3d73f64ba0cc590fd7e26b4cbf0575c771874053c0b56a2527107c57c2",
+      "size": 48066,
+      "supportedOS": [
+        {
+          "minimum": "15.0",
+          "maximum": "36.7"
+        }
+      ],
+      "featured": false,
+      "isPrivate": false,
+      "icon": "assets/icon.png",
+      "screenshots": [
+        "assets/IMG_0361.png",
+        "assets/IMG_0804.png",
+        "assets/IMG_3456.png",
+        "assets/IMG_1208.png"
+      ],
+      "password": "killuatweaks"
+    },
+    {
+      "identifier": "anten",
+      "name": "Aimlock - Anten",
+      "author": "briancrack",
+      "version": "1.0.0",
+      "summary": "𝐚𝐝𝐦𝐢𝐧 • 𝐊𝐢𝐥𝐥𝐮𝐚",
+      "description": "𝐙𝐚𝐥𝐨 𝟎𝟑𝟒𝟖𝟔𝟎𝟗𝟓𝟔𝟐 • 𝐓𝐞𝐥𝐞𝐆𝐫𝐚𝐦 @𝐊𝐢𝐥𝐥𝐮𝐚",
+      "category": "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+      "tags": [
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐧𝐭𝐞𝐧 𝐭𝐚𝐲 )",
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )"
+      ],
+      "publishedAt": "2026-09-15T08:00:00Z",
+      "download": "packages/Aimlock - Anten.3105",
+      "sha256": "9ee3bec2bea568e610abea16a78c1142ff1674c29368f893e314e4702ad65807",
+      "size": 47951,
+      "supportedOS": [
+        {
+          "minimum": "15.0",
+          "maximum": "36.7"
+        }
+      ],
+      "featured": false,
+      "isPrivate": false,
+      "icon": "assets/icon.png",
+      "screenshots": [
+        "assets/IMG_0361.png",
+        "assets/IMG_0804.png",
+        "assets/IMG_3456.png",
+        "assets/IMG_1208.png"
+      ],
+      "password": "killuatweaks"
+    },
+    {
+      "identifier": "aimbot",
+      "name": "AimLock",
+      "author": "killua",
+      "version": "1.0.0",
+      "summary": "𝐚𝐝𝐦𝐢𝐧 • 𝐊𝐢𝐥𝐥𝐮𝐚",
+      "description": "𝐙𝐚𝐥𝐨 𝟎𝟑𝟒𝟖𝟔𝟎𝟗𝟓𝟔𝟐 • 𝐓𝐞𝐥𝐞𝐆𝐫𝐚𝐦 @𝐊𝐢𝐥𝐥𝐮𝐚",
+      "category": "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+      "tags": [
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )"
+      ],
+      "publishedAt": "2026-09-15T08:00:00Z",
+      "download": "packages/AimLock.3105",
+      "sha256": "e2be3dd8a874f70b7a1d92e0a5798f9ff9e0838e4121e92f75a72b183f6950b3",
+      "size": 48565,
+      "supportedOS": [
+        {
+          "minimum": "15.0",
+          "maximum": "36.7"
+        }
+      ],
+      "featured": false,
+      "isPrivate": false,
+      "icon": "assets/icon.png",
+      "screenshots": [
+        "assets/IMG_0361.png",
+        "assets/IMG_0804.png",
+        "assets/IMG_3456.png",
+        "assets/IMG_1208.png"
+      ],
+      "password": "killuatweaks"
+    },
+    {
+      "identifier": "magicanten",
+      "name": "AimMagic - Anten",
+      "author": "killua",
+      "version": "1.0.0",
+      "summary": "𝐚𝐝𝐦𝐢𝐧 • 𝐊𝐢𝐥𝐥𝐮𝐚",
+      "description": "𝐙𝐚𝐥𝐨 𝟎𝟑𝟒𝟖𝟔𝟎𝟗𝟓𝟔𝟐 • 𝐓𝐞𝐥𝐞𝐆𝐫𝐚𝐦 @𝐊𝐢𝐥𝐥𝐮𝐚",
+      "category": "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+      "tags": [
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐧𝐭𝐞𝐧 𝐭𝐚𝐲 )",
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )"
+      ],
+      "publishedAt": "2026-09-15T08:00:00Z",
+      "download": "packages/AimMagic - Anten.3105",
+      "sha256": "2082b8f84e3e5a9e99b54e7926ad20bffdc7354456b1005f094a88608d11415c",
+      "size": 48048,
+      "supportedOS": [
+        {
+          "minimum": "15.0",
+          "maximum": "36.7"
+        }
+      ],
+      "featured": false,
+      "isPrivate": false,
+      "icon": "assets/icon.png",
+      "screenshots": [
+        "assets/IMG_0361.png",
+        "assets/IMG_0804.png",
+        "assets/IMG_3456.png",
+        "assets/IMG_1208.png"
+      ],
+      "password": "killuatweaks"
+    },
+    {
+      "identifier": "bnhaag2hh",
+      "name": "AimMagic",
+      "author": "killua",
+      "version": "1.0.0",
+      "summary": "𝐚𝐝𝐦𝐢𝐧 • 𝐊𝐢𝐥𝐥𝐮𝐚",
+      "description": "𝐙𝐚𝐥𝐨 𝟎𝟑𝟒𝟖𝟔𝟎𝟗𝟓𝟔𝟐 • 𝐓𝐞𝐥𝐞𝐆𝐫𝐚𝐦 @𝐊𝐢𝐥𝐥𝐮𝐚",
+      "category": "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+      "tags": [
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )"
+      ],
+      "publishedAt": "2026-09-15T08:00:00Z",
+      "download": "packages/AimMagic.3105",
+      "sha256": "e39a4b20803df8c9729d34091a425a49819b553972b8c89fb4f19845e842ca38",
+      "size": 48566,
+      "supportedOS": [
+        {
+          "minimum": "15.0",
+          "maximum": "36.7"
+        }
+      ],
+      "featured": false,
+      "isPrivate": false,
+      "icon": "assets/icon.png",
+      "screenshots": [
+        "assets/IMG_0361.png",
+        "assets/IMG_0804.png",
+        "assets/IMG_3456.png",
+        "assets/IMG_1208.png"
+      ],
+      "password": "killuatweaks"
+    },
+    {
+      "identifier": "neckanten",
+      "name": "AimNeck - Anten",
+      "author": "killua",
+      "version": "1.0.0",
+      "summary": "𝐚𝐝𝐦𝐢𝐧 • 𝐊𝐢𝐥𝐥𝐮𝐚",
+      "description": "𝐙𝐚𝐥𝐨 𝟎𝟑𝟒𝟖𝟔𝟎𝟗𝟓𝟔𝟐 • 𝐓𝐞𝐥𝐞𝐆𝐫𝐚𝐦 @𝐊𝐢𝐥𝐥𝐮𝐚",
+      "category": "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+      "tags": [
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐧𝐭𝐞𝐧 𝐭𝐚𝐲 )",
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )"
+      ],
+      "publishedAt": "2026-09-15T08:00:00Z",
+      "download": "packages/AimNeck - Anten.3105",
+      "sha256": "ad984f6228ac9db673db921da6824d8cfd632d93564d532740e1ba2adf71d2a6",
+      "size": 47951,
+      "supportedOS": [
+        {
+          "minimum": "15.0",
+          "maximum": "36.7"
+        }
+      ],
+      "featured": false,
+      "isPrivate": false,
+      "icon": "assets/icon.png",
+      "screenshots": [
+        "assets/IMG_0361.png",
+        "assets/IMG_0804.png",
+        "assets/IMG_3456.png",
+        "assets/IMG_1208.png"
+      ],
+      "password": "killuatweaks"
+    },
+    {
+      "identifier": "aimneck",
+      "name": "AimNeck",
+      "author": "killua",
+      "version": "1.0.0",
+      "summary": "𝐚𝐝𝐦𝐢𝐧 • 𝐊𝐢𝐥𝐥𝐮𝐚",
+      "description": "𝐙𝐚𝐥𝐨 𝟎𝟑𝟒𝟖𝟔𝟎𝟗𝟓𝟔𝟐 • 𝐓𝐞𝐥𝐞𝐆𝐫𝐚𝐦 @𝐊𝐢𝐥𝐥𝐮𝐚",
+      "category": "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+      "tags": [
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )"
+      ],
+      "publishedAt": "2026-09-15T08:00:00Z",
+      "download": "packages/AimNeck.3105",
+      "sha256": "f8ef07b1bca6c61426ab997637bdf74cb43186df9d82e218ca8a309a031d3f95",
+      "size": 48565,
+      "supportedOS": [
+        {
+          "minimum": "15.0",
+          "maximum": "36.7"
+        }
+      ],
+      "featured": false,
+      "isPrivate": false,
+      "icon": "assets/icon.png",
+      "screenshots": [
+        "assets/IMG_0361.png",
+        "assets/IMG_0804.png",
+        "assets/IMG_3456.png",
+        "assets/IMG_1208.png"
+      ],
+      "password": "killuatweaks"
+    },
+    {
+      "identifier": "bdvi",
+      "name": "Nhẹ Tâm V2",
+      "author": "killua",
+      "version": "1.0.0",
+      "summary": "𝐚𝐝𝐦𝐢𝐧 • 𝐊𝐢𝐥𝐥𝐮𝐚",
+      "description": "𝐙𝐚𝐥𝐨 𝟎𝟑𝟒𝟖𝟔𝟎𝟗𝟓𝟔𝟐 • 𝐓𝐞𝐥𝐞𝐆𝐫𝐚𝐦 @𝐊𝐢𝐥𝐥𝐮𝐚",
+      "category": "𝐃𝐢̣𝐧𝐡 𝐕𝐢̣ 𝐌𝐚̀𝐮",
+      "tags": [
+        "𝐃𝐢̣𝐧𝐡 𝐕𝐢̣ 𝐌𝐚̀𝐮",
+        "𝐃𝐢̣𝐧𝐡 𝐕𝐢̣ 𝐌𝐚̀𝐮"
+      ],
+      "publishedAt": "2026-09-15T08:00:00Z",
+      "download": "packages/Nhẹ Tâm V2.3105",
+      "sha256": "0432e5d6edd3b565487c160342e71358bca39b675ca0da36b3fcc24194de5e09",
+      "size": 48498,
+      "supportedOS": [
+        {
+          "minimum": "15.0",
+          "maximum": "36.7"
+        }
+      ],
+      "featured": false,
+      "isPrivate": false,
+      "icon": "assets/icon.png",
+      "screenshots": [
+        "assets/dviv5.png",
+        "assets/IMG_0804.png",
+        "assets/IMG_0804.png",
+        "assets/IMG_3456.png",
+        "assets/IMG_1208.png"
+      ],
+      "password": "killuatweaks"
+    },
+    {
+      "identifier": "headantenv2",
+      "name": "Nhẹ Tâm",
+      "author": "killua",
+      "version": "1.0.0",
+      "summary": "𝐚𝐝𝐦𝐢𝐧 • 𝐊𝐢𝐥𝐥𝐮𝐚",
+      "description": "𝐙𝐚𝐥𝐨 𝟎𝟑𝟒𝟖𝟔𝟎𝟗𝟓𝟔𝟐 • 𝐓𝐞𝐥𝐞𝐆𝐫𝐚𝐦 @𝐊𝐢𝐥𝐥𝐮𝐚",
+      "category": "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+      "tags": [
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐧𝐭𝐞𝐧 𝐭𝐚𝐲 )",
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )"
+      ],
+      "publishedAt": "2026-09-15T08:00:00Z",
+      "download": "packages/Nhẹ Tâm.3105",
+      "sha256": "23443fb21116314c6fac1f02aea09bcad058c1a724705307f1602c7eef5a7d3a",
+      "size": 48492,
+      "supportedOS": [
+        {
+          "minimum": "15.0",
+          "maximum": "36.7"
+        }
+      ],
+      "featured": false,
+      "isPrivate": false,
+      "icon": "assets/icon.png",
+      "screenshots": [
+        "assets/IMG_0361.png",
+        "assets/IMG_0804.png",
+        "assets/IMG_3456.png",
+        "assets/IMG_1208.png"
+      ],
+      "password": "killuatweaks"
+    },
+    {
+      "identifier": "bnhaimrag2",
+      "name": "R8 Cân Check Tâm-Cap USP",
+      "author": "killua",
+      "version": "1.0.0",
+      "summary": "𝐚𝐝𝐦𝐢𝐧 • 𝐊𝐢𝐥𝐥𝐮𝐚",
+      "description": "𝐙𝐚𝐥𝐨 𝟎𝟑𝟒𝟖𝟔𝟎𝟗𝟓𝟔𝟐 • 𝐓𝐞𝐥𝐞𝐆𝐫𝐚𝐦 @𝐊𝐢𝐥𝐥𝐮𝐚",
+      "category": "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+      "tags": [
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )"
+      ],
+      "publishedAt": "2026-09-15T08:00:00Z",
+      "download": "packages/R8 Cân Check Tâm-Cap USP.3105",
+      "sha256": "3324005c1b3e6e85f61f5c3fcd492e4ac9a68314ac9a13b5f6c7c43df9bda309",
+      "size": 48493,
+      "supportedOS": [
+        {
+          "minimum": "15.0",
+          "maximum": "36.7"
+        }
+      ],
+      "featured": false,
+      "isPrivate": false,
+      "icon": "assets/icon.png",
+      "screenshots": [
+        "assets/IMG_0361.png",
+        "assets/IMG_0804.png",
+        "assets/IMG_3456.png",
+        "assets/IMG_1208.png"
+      ],
+      "password": "killuatweaks"
+    },
+    {
+      "identifier": "r8",
+      "name": "R8 CÂN CHECK TÂM",
+      "author": "killua",
+      "version": "1.0.0",
+      "summary": "𝐚𝐝𝐦𝐢𝐧 • 𝐊𝐢𝐥𝐥𝐮𝐚",
+      "description": "𝐙𝐚𝐥𝐨 𝟎𝟑𝟒𝟖𝟔𝟎𝟗𝟓𝟔𝟐 • 𝐓𝐞𝐥𝐞𝐆𝐫𝐚𝐦 @𝐊𝐢𝐥𝐥𝐮𝐚",
+      "category": "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+      "tags": [
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )"
+      ],
+      "publishedAt": "2026-09-15T08:00:00Z",
+      "download": "packages/R8 CÂN CHECK TÂM.3105",
+      "sha256": "3a1acdf36a7615a55b1e59397c86f612116d48fbf6cb80dde92c6a6382bc6ade",
+      "size": 48070,
+      "supportedOS": [
+        {
+          "minimum": "15.0",
+          "maximum": "36.7"
+        }
+      ],
+      "featured": false,
+      "isPrivate": false,
+      "icon": "assets/icon.png",
+      "screenshots": [
+        "assets/IMG_0361.png",
+        "assets/IMG_0804.png",
+        "assets/IMG_3456.png",
+        "assets/IMG_1208.png"
+      ],
+      "password": "killuatweaks"
+    },
+    {
+      "identifier": "r8cap",
+      "name": "Định Vị Anten Lẻ Không Aim",
+      "author": "killua",
+      "version": "1.0.0",
+      "summary": "𝐚𝐝𝐦𝐢𝐧 • 𝐊𝐢𝐥𝐥𝐮𝐚",
+      "description": "𝐙𝐚𝐥𝐨 𝟎𝟑𝟒𝟖𝟔𝟎𝟗𝟓𝟔𝟐 • 𝐓𝐞𝐥𝐞𝐆𝐫𝐚𝐦 @𝐊𝐢𝐥𝐥𝐮𝐚",
+      "category": "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+      "tags": [
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+        "𝐊𝐢𝐥𝐥𝐮𝐚 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )"
+      ],
+      "publishedAt": "2026-09-15T08:00:00Z",
+      "download": "packages/Định Vị Anten Lẻ Không Aim.3105",
+      "sha256": "ba22235b43f1b3a185339d6a5135bd5c9bb1188be436851c7c4f5c9512d9f74f",
+      "size": 47988,
+      "supportedOS": [
+        {
+          "minimum": "15.0",
+          "maximum": "36.7"
+        }
+      ],
+      "featured": false,
+      "isPrivate": false,
+      "icon": "assets/icon.png",
+      "screenshots": [
+        "assets/IMG_0361.png",
+        "assets/IMG_0804.png",
+        "assets/IMG_3456.png",
+        "assets/IMG_1208.png"
+      ],
+      "password": "killuatweaks"
+    }
+  ]
+}
